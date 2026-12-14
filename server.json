@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cvsteps/cvsteps",
+  "title": "CV Steps",
+  "description": "Career-change data for AI assistants: where a job leads next, US pay and openings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cvsteps.com/mcp-server/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cvsteps.com/mcp"
+    }
+  ]
+}
